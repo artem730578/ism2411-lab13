@@ -1,3 +1,18 @@
+# Reflection
+# 1. A boolean filter checks a condition for every row (True or False)
+#    and keeps only the rows where the answer is True. For example,
+#    df[df["region"] == "South"] keeps only the orders from the South.
+#
+# 2. df["revenue"] (single brackets) returns a Series - one column of values.
+#    df[["revenue"]] (double brackets) returns a DataFrame - a table with
+#    one column. It matters when a method expects a table, for example
+#    when selecting several columns or saving with to_csv.
+#
+# 3. The most compelling reason to use pandas over Excel is that every step
+#    is written in code, so I can rerun the whole analysis on new data in
+#    seconds and get the same result. It also handles thousands or millions
+#    of rows without slowing down.
+
 import pandas as pd
 
 df = pd.read_csv("data/retail_sales.csv")
